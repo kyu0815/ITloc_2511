@@ -1,0 +1,2 @@
+git config --golbal user.name "sunkum7275-cmyk"
+git config --golbal user.email "sunkum7275@gmail.com"
